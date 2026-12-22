@@ -1,0 +1,12 @@
+{
+  "name": "奶蛙逛河地大 · 增强版",
+  "short_name": "奶蛙漫游",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#97d9ff",
+  "theme_color": "#8adeff",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
